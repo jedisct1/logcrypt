@@ -143,7 +143,7 @@ impl LogParser {
             }
         }
 
-        replacements.sort_by(|a, b| b.0.cmp(&a.0));
+        replacements.sort_by_key(|replacement| std::cmp::Reverse(replacement.0));
 
         for (start, end, replacement) in replacements {
             let before = &result[..start];
