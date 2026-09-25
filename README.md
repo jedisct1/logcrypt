@@ -64,7 +64,7 @@ Supported Log Formats:
 
 ```bash
 # Clone the repository
-git clone https://github.com/jedisct1/rust-logcrypt.git
+git clone https://github.com/jedisct1/logcrypt.git
 cd logcrypt
 
 # Build with Cargo
